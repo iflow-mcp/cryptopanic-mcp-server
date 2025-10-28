@@ -65,5 +65,8 @@ def concatenate_news(news_items: list) -> str:
         concatenated_text += f"- {title}\n"
     return concatenated_text.strip()
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
